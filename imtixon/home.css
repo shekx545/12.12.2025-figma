@@ -1,0 +1,412 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background: #FFFFFF;
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    border-bottom: 1px solid #EAE1D1;
+    font-size: 14px;
+}
+.top-bar {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.top-bar a {
+    text-decoration: none;
+    color: #333;
+}
+
+.top-bar a.active {
+    color: #8b5cf6;
+    font-weight: 600;
+}
+
+.top-left a {
+    margin-right: 20px;
+    text-decoration: none;
+    color: #555;
+}
+
+.top-left a.active {
+    font-weight: 600;
+}
+
+.top-center {
+    color: #444;
+}
+
+.learn-more {
+    background: #ff5a5f;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin-left: 8px;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.top-right select {
+    margin-left: 10px;
+    padding: 3px 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 40px;
+    background: #fff;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.nav-logo img {
+    width: 109;
+    height: 27;
+    opacity: 1;
+
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+}
+
+.nav-menu a.active {
+    color: #ff6aa2;
+    font-weight: 600;
+}
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.icon {
+    font-size: 18px;
+}
+
+.icon-badge {
+    position: relative;
+    font-size: 18px;
+    text-decoration: none;
+    color: #000;
+}
+
+.badge {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background: #9b6cff;
+    color: #fff;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 50%;
+}
+
+.hero {
+    display: flex;
+    min-height: 500px;
+    background: linear-gradient(90deg, #fde6dc 50%, #ead7ea 50%);
+}
+
+.hero-left {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-left img {
+    max-width: 90%;
+}
+
+.hero-right {
+    flex: 1;
+    padding: 60px;
+    position: relative;
+}
+
+.deal-badge {
+    border: 2px dashed #333;
+    display: inline-block;
+    padding: 10px 14px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.deal-badge span {
+    color: #7a5cff;
+    font-size: 20px;
+}
+
+.season {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.sale-text {
+    font-size: 72px;
+    color: #b68cff;
+    line-height: 1;
+}
+
+.sale-text span {
+    color: #ff4fa3;
+    border: 3px solid #ff4fa3;
+    padding: 0 10px;
+    margin-left: 10px;
+}
+
+.subtitle {
+    font-size: 18px;
+    margin: 15px 0 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.btn.primary {
+    border: 2px solid #000;
+    color: #000;
+}
+
+.btn.link {
+    color: #000;
+}
+
+.new-store {
+    text-align: center;
+    margin-top: 40px;
+    font-family: Arial, sans-serif;
+}
+
+.new-store .label {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: orange;
+    margin-bottom: 10px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: 14px;
+    color: black;
+    position: relative;
+    padding-bottom: 4px;
+}
+
+.menu .girls {
+    color: #8b5cf6;
+}
+
+.menu .girls::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 2px;
+    background: #8b5cf6;
+}
+
+.menu a:hover {
+    opacity: 0.7;
+}
+
+.products {
+    width: 1200px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.products img {
+    width: 100%;
+    display: block;
+}
+
+.sale-banner {
+    width: 1200px;
+    height: 350px;
+    margin: 40px auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.sale-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.sale-text {
+    position: absolute;
+    left: 60px;
+    top: 70px;
+    max-width: 420px;
+}
+
+.sale-text h1 {
+    font-size: 56px;
+    color: #9b6cff;
+    margin-bottom: 15px;
+    font-family: cursive;
+}
+
+.sale-text p {
+    font-size: 16px;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.sale-text button {
+    padding: 12px 28px;
+    border: none;
+    background: #f04e3e;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.category-section {
+    width: 1200px;
+    margin: 60px auto;
+    font-family: Arial, sans-serif;
+}
+
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.section-head h2 {
+    font-size: 18px;
+    color: #7c3aed;
+}
+
+.section-head a {
+    font-size: 14px;
+    text-decoration: none;
+    color: #333;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.category-grid img {
+    width: 100%;
+    display: block;
+    background: #fff;
+}
+
+.insta-section {
+    width: 1200px;
+    margin: 60px auto;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.insta-section h2 {
+    font-size: 16px;
+    color: #8b5cf6;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.insta-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+}
+
+.insta-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.footer {
+    width: 1200px;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.footer-top {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 40px;
+    padding: 50px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.col h4 {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.col p {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    font-size: 13px;
+}
+
+.payments img {
+    height: 22px;
+    margin-left: 10px;
+}
